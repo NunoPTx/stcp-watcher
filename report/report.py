@@ -72,13 +72,47 @@ def read_csv(z, name, **kw):
 def active_services(cal, cd, d: date) -> set:
     ds = d.strftime("%Y%m%d")
     s = set()
+
     if len(cal):
-        m = (cal.start_date <= ds) & (cal.end_date >= ds) & (cal[DAYS[d.weekday()]] == "1")
+        m = (
+            (cal.start_date <= ds)
+            & (cal.end_date >= ds)
+            & (cal[DAYS[d.weekday()]] == "1")
+        )
         s |= set(cal.loc[m, "service_id"])
+
     if len(cd):
         on = cd[cd.date == ds]
         s |= set(on[on.exception_type == "1"].service_id)
         s -= set(on[on.exception_type == "2"].service_id)
+
+    if s or not len(cd):
+        return s
+
+    dates = pd.to_datetime(cd["date"], format="%Y%m%d", errors="coerce").dropna()
+    latest_date = dates.max().date()
+
+    # Only extend service beyond the feed's final listed date.
+    if d <= latest_date:
+        return s
+
+    same_weekdays = sorted({
+        item.date() for item in dates
+        if item.date() < d and item.date().weekday() == d.weekday()
+    }, reverse=True)
+
+    for source_date in same_weekdays:
+        on = cd[cd.date == source_date.strftime("%Y%m%d")]
+        fallback = set(on[on.exception_type == "1"].service_id)
+        fallback -= set(on[on.exception_type == "2"].service_id)
+
+        if fallback:
+            print(
+                f"WARNING: no GTFS service listed for {d}; "
+                f"using {source_date}'s weekday schedule as a template."
+            )
+            return fallback
+
     return s
 
 
