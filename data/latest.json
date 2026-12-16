@@ -1,21 +1,21 @@
 {
  "SERVICE_DATE": "2026-12-15",
- "GENERATED_AT": "2026-12-16T15:02:41+00:00",
+ "GENERATED_AT": "2026-12-16T16:12:41+00:00",
  "RELIABLE": false,
  "QUALITY": {
   "POLL_COVERAGE_PCT": 14.7,
   "MAX_POLL_GAP_MIN": 1283.2,
   "FAILED_POLLS": 0,
   "LIVE_TRIPS_IN_WINDOW": 370,
-  "UNMATCHED_LIVE_TRIPS": 145,
-  "UNMATCHED_PCT": 39.2
+  "UNMATCHED_LIVE_TRIPS": 58,
+  "UNMATCHED_PCT": 15.7
  },
  "TOTAL": {
-  "SCHEDULED": 5650,
-  "COMPLETED": 218,
-  "NOT_SEEN": 126,
-  "UNKNOWN": 5306,
-  "PCT_COMPLETED": 63.4
+  "SCHEDULED": 5599,
+  "COMPLETED": 305,
+  "NOT_SEEN": 36,
+  "UNKNOWN": 5258,
+  "PCT_COMPLETED": 89.4
  },
  "LINES": [
   {
@@ -192,10 +192,10 @@
   {
    "LINE": "11M",
    "DIRECTION": 1,
-   "SCHEDULED": 10,
+   "SCHEDULED": 5,
    "COMPLETED": 0,
    "NOT_SEEN": 0,
-   "UNKNOWN": 10,
+   "UNKNOWN": 5,
    "PCT_COMPLETED": null
   },
   {
@@ -310,19 +310,19 @@
    "LINE": "204",
    "DIRECTION": 0,
    "SCHEDULED": 69,
-   "COMPLETED": 0,
-   "NOT_SEEN": 4,
+   "COMPLETED": 4,
+   "NOT_SEEN": 0,
    "UNKNOWN": 65,
-   "PCT_COMPLETED": 0.0
+   "PCT_COMPLETED": 100.0
   },
   {
    "LINE": "204",
    "DIRECTION": 1,
    "SCHEDULED": 67,
-   "COMPLETED": 0,
-   "NOT_SEEN": 4,
+   "COMPLETED": 4,
+   "NOT_SEEN": 0,
    "UNKNOWN": 63,
-   "PCT_COMPLETED": 0.0
+   "PCT_COMPLETED": 100.0
   },
   {
    "LINE": "205",
@@ -426,10 +426,10 @@
   {
    "LINE": "301",
    "DIRECTION": 0,
-   "SCHEDULED": 46,
+   "SCHEDULED": 42,
    "COMPLETED": 0,
    "NOT_SEEN": 0,
-   "UNKNOWN": 46,
+   "UNKNOWN": 42,
    "PCT_COMPLETED": null
   },
   {
@@ -471,20 +471,20 @@
   {
    "LINE": "305",
    "DIRECTION": 0,
-   "SCHEDULED": 75,
-   "COMPLETED": 0,
-   "NOT_SEEN": 7,
-   "UNKNOWN": 68,
-   "PCT_COMPLETED": 0.0
+   "SCHEDULED": 70,
+   "COMPLETED": 6,
+   "NOT_SEEN": 0,
+   "UNKNOWN": 64,
+   "PCT_COMPLETED": 100.0
   },
   {
    "LINE": "305",
    "DIRECTION": 1,
-   "SCHEDULED": 77,
-   "COMPLETED": 0,
-   "NOT_SEEN": 6,
-   "UNKNOWN": 71,
-   "PCT_COMPLETED": 0.0
+   "SCHEDULED": 73,
+   "COMPLETED": 6,
+   "NOT_SEEN": 0,
+   "UNKNOWN": 67,
+   "PCT_COMPLETED": 100.0
   },
   {
    "LINE": "400",
@@ -507,20 +507,20 @@
   {
    "LINE": "401",
    "DIRECTION": 0,
-   "SCHEDULED": 56,
-   "COMPLETED": 1,
-   "NOT_SEEN": 2,
-   "UNKNOWN": 53,
-   "PCT_COMPLETED": 33.3
+   "SCHEDULED": 52,
+   "COMPLETED": 3,
+   "NOT_SEEN": 0,
+   "UNKNOWN": 49,
+   "PCT_COMPLETED": 100.0
   },
   {
    "LINE": "401",
    "DIRECTION": 1,
-   "SCHEDULED": 56,
-   "COMPLETED": 0,
-   "NOT_SEEN": 2,
-   "UNKNOWN": 54,
-   "PCT_COMPLETED": 0.0
+   "SCHEDULED": 53,
+   "COMPLETED": 2,
+   "NOT_SEEN": 0,
+   "UNKNOWN": 51,
+   "PCT_COMPLETED": 100.0
   },
   {
    "LINE": "402",
@@ -562,37 +562,37 @@
    "LINE": "404",
    "DIRECTION": 0,
    "SCHEDULED": 55,
-   "COMPLETED": 0,
-   "NOT_SEEN": 7,
+   "COMPLETED": 7,
+   "NOT_SEEN": 0,
    "UNKNOWN": 48,
-   "PCT_COMPLETED": 0.0
+   "PCT_COMPLETED": 100.0
   },
   {
    "LINE": "404",
    "DIRECTION": 1,
    "SCHEDULED": 53,
-   "COMPLETED": 0,
-   "NOT_SEEN": 7,
-   "UNKNOWN": 46,
-   "PCT_COMPLETED": 0.0
+   "COMPLETED": 6,
+   "NOT_SEEN": 0,
+   "UNKNOWN": 47,
+   "PCT_COMPLETED": 100.0
   },
   {
    "LINE": "500",
    "DIRECTION": 0,
-   "SCHEDULED": 71,
-   "COMPLETED": 0,
-   "NOT_SEEN": 5,
-   "UNKNOWN": 66,
-   "PCT_COMPLETED": 0.0
+   "SCHEDULED": 60,
+   "COMPLETED": 5,
+   "NOT_SEEN": 0,
+   "UNKNOWN": 55,
+   "PCT_COMPLETED": 100.0
   },
   {
    "LINE": "500",
    "DIRECTION": 1,
-   "SCHEDULED": 70,
-   "COMPLETED": 0,
-   "NOT_SEEN": 5,
-   "UNKNOWN": 65,
-   "PCT_COMPLETED": 0.0
+   "SCHEDULED": 59,
+   "COMPLETED": 5,
+   "NOT_SEEN": 0,
+   "UNKNOWN": 54,
+   "PCT_COMPLETED": 100.0
   },
   {
    "LINE": "501",
@@ -688,37 +688,37 @@
    "LINE": "506",
    "DIRECTION": 0,
    "SCHEDULED": 37,
-   "COMPLETED": 0,
-   "NOT_SEEN": 4,
+   "COMPLETED": 4,
+   "NOT_SEEN": 0,
    "UNKNOWN": 33,
-   "PCT_COMPLETED": 0.0
+   "PCT_COMPLETED": 100.0
   },
   {
    "LINE": "506",
    "DIRECTION": 1,
    "SCHEDULED": 36,
-   "COMPLETED": 0,
-   "NOT_SEEN": 4,
+   "COMPLETED": 4,
+   "NOT_SEEN": 0,
    "UNKNOWN": 32,
-   "PCT_COMPLETED": 0.0
+   "PCT_COMPLETED": 100.0
   },
   {
    "LINE": "507",
    "DIRECTION": 0,
-   "SCHEDULED": 36,
-   "COMPLETED": 0,
-   "NOT_SEEN": 5,
-   "UNKNOWN": 31,
-   "PCT_COMPLETED": 0.0
+   "SCHEDULED": 38,
+   "COMPLETED": 5,
+   "NOT_SEEN": 0,
+   "UNKNOWN": 33,
+   "PCT_COMPLETED": 100.0
   },
   {
    "LINE": "507",
    "DIRECTION": 1,
-   "SCHEDULED": 38,
-   "COMPLETED": 0,
-   "NOT_SEEN": 4,
-   "UNKNOWN": 34,
-   "PCT_COMPLETED": 0.0
+   "SCHEDULED": 37,
+   "COMPLETED": 4,
+   "NOT_SEEN": 0,
+   "UNKNOWN": 33,
+   "PCT_COMPLETED": 100.0
   },
   {
    "LINE": "508",
@@ -850,55 +850,55 @@
    "LINE": "700",
    "DIRECTION": 0,
    "SCHEDULED": 53,
-   "COMPLETED": 2,
-   "NOT_SEEN": 2,
+   "COMPLETED": 4,
+   "NOT_SEEN": 0,
    "UNKNOWN": 49,
-   "PCT_COMPLETED": 50.0
+   "PCT_COMPLETED": 100.0
   },
   {
    "LINE": "700",
    "DIRECTION": 1,
    "SCHEDULED": 54,
-   "COMPLETED": 2,
-   "NOT_SEEN": 2,
+   "COMPLETED": 4,
+   "NOT_SEEN": 0,
    "UNKNOWN": 50,
-   "PCT_COMPLETED": 50.0
+   "PCT_COMPLETED": 100.0
   },
   {
    "LINE": "701",
    "DIRECTION": 0,
    "SCHEDULED": 64,
-   "COMPLETED": 4,
-   "NOT_SEEN": 2,
+   "COMPLETED": 6,
+   "NOT_SEEN": 0,
    "UNKNOWN": 58,
-   "PCT_COMPLETED": 66.7
+   "PCT_COMPLETED": 100.0
   },
   {
    "LINE": "701",
    "DIRECTION": 1,
-   "SCHEDULED": 63,
-   "COMPLETED": 2,
-   "NOT_SEEN": 2,
-   "UNKNOWN": 59,
-   "PCT_COMPLETED": 50.0
+   "SCHEDULED": 62,
+   "COMPLETED": 4,
+   "NOT_SEEN": 0,
+   "UNKNOWN": 58,
+   "PCT_COMPLETED": 100.0
   },
   {
    "LINE": "702",
    "DIRECTION": 0,
    "SCHEDULED": 63,
-   "COMPLETED": 0,
-   "NOT_SEEN": 5,
+   "COMPLETED": 4,
+   "NOT_SEEN": 1,
    "UNKNOWN": 58,
-   "PCT_COMPLETED": 0.0
+   "PCT_COMPLETED": 80.0
   },
   {
    "LINE": "702",
    "DIRECTION": 1,
    "SCHEDULED": 62,
-   "COMPLETED": 0,
-   "NOT_SEEN": 5,
-   "UNKNOWN": 57,
-   "PCT_COMPLETED": 0.0
+   "COMPLETED": 4,
+   "NOT_SEEN": 0,
+   "UNKNOWN": 58,
+   "PCT_COMPLETED": 100.0
   },
   {
    "LINE": "703",
@@ -993,20 +993,20 @@
   {
    "LINE": "800",
    "DIRECTION": 0,
-   "SCHEDULED": 70,
-   "COMPLETED": 0,
-   "NOT_SEEN": 4,
-   "UNKNOWN": 66,
-   "PCT_COMPLETED": 0.0
+   "SCHEDULED": 68,
+   "COMPLETED": 4,
+   "NOT_SEEN": 0,
+   "UNKNOWN": 64,
+   "PCT_COMPLETED": 100.0
   },
   {
    "LINE": "800",
    "DIRECTION": 1,
-   "SCHEDULED": 68,
-   "COMPLETED": 0,
-   "NOT_SEEN": 3,
-   "UNKNOWN": 65,
-   "PCT_COMPLETED": 0.0
+   "SCHEDULED": 66,
+   "COMPLETED": 3,
+   "NOT_SEEN": 0,
+   "UNKNOWN": 63,
+   "PCT_COMPLETED": 100.0
   },
   {
    "LINE": "801",
