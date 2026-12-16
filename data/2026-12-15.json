@@ -1,0 +1,1264 @@
+{
+ "SERVICE_DATE": "2026-12-15",
+ "GENERATED_AT": "2026-12-16T12:05:59+00:00",
+ "RELIABLE": false,
+ "QUALITY": {
+  "POLL_COVERAGE_PCT": 14.7,
+  "MAX_POLL_GAP_MIN": 1283.2,
+  "FAILED_POLLS": 0,
+  "LIVE_TRIPS_IN_WINDOW": 370,
+  "UNMATCHED_LIVE_TRIPS": 145,
+  "UNMATCHED_PCT": 39.2
+ },
+ "TOTAL": {
+  "SCHEDULED": 5650,
+  "COMPLETED": 218,
+  "NOT_SEEN": 126,
+  "UNKNOWN": 5306,
+  "PCT_COMPLETED": 63.4
+ },
+ "LINES": [
+  {
+   "LINE": "1M",
+   "DIRECTION": 0,
+   "SCHEDULED": 5,
+   "COMPLETED": 0,
+   "NOT_SEEN": 0,
+   "UNKNOWN": 5,
+   "PCT_COMPLETED": null
+  },
+  {
+   "LINE": "1M",
+   "DIRECTION": 1,
+   "SCHEDULED": 6,
+   "COMPLETED": 0,
+   "NOT_SEEN": 0,
+   "UNKNOWN": 6,
+   "PCT_COMPLETED": null
+  },
+  {
+   "LINE": "2M",
+   "DIRECTION": 0,
+   "SCHEDULED": 5,
+   "COMPLETED": 0,
+   "NOT_SEEN": 0,
+   "UNKNOWN": 5,
+   "PCT_COMPLETED": null
+  },
+  {
+   "LINE": "2M",
+   "DIRECTION": 1,
+   "SCHEDULED": 6,
+   "COMPLETED": 0,
+   "NOT_SEEN": 0,
+   "UNKNOWN": 6,
+   "PCT_COMPLETED": null
+  },
+  {
+   "LINE": "3M",
+   "DIRECTION": 0,
+   "SCHEDULED": 8,
+   "COMPLETED": 0,
+   "NOT_SEEN": 0,
+   "UNKNOWN": 8,
+   "PCT_COMPLETED": null
+  },
+  {
+   "LINE": "3M",
+   "DIRECTION": 1,
+   "SCHEDULED": 8,
+   "COMPLETED": 0,
+   "NOT_SEEN": 0,
+   "UNKNOWN": 8,
+   "PCT_COMPLETED": null
+  },
+  {
+   "LINE": "4M",
+   "DIRECTION": 0,
+   "SCHEDULED": 5,
+   "COMPLETED": 0,
+   "NOT_SEEN": 0,
+   "UNKNOWN": 5,
+   "PCT_COMPLETED": null
+  },
+  {
+   "LINE": "4M",
+   "DIRECTION": 1,
+   "SCHEDULED": 6,
+   "COMPLETED": 0,
+   "NOT_SEEN": 0,
+   "UNKNOWN": 6,
+   "PCT_COMPLETED": null
+  },
+  {
+   "LINE": "5M",
+   "DIRECTION": 0,
+   "SCHEDULED": 5,
+   "COMPLETED": 0,
+   "NOT_SEEN": 0,
+   "UNKNOWN": 5,
+   "PCT_COMPLETED": null
+  },
+  {
+   "LINE": "5M",
+   "DIRECTION": 1,
+   "SCHEDULED": 6,
+   "COMPLETED": 0,
+   "NOT_SEEN": 0,
+   "UNKNOWN": 6,
+   "PCT_COMPLETED": null
+  },
+  {
+   "LINE": "7M",
+   "DIRECTION": 0,
+   "SCHEDULED": 5,
+   "COMPLETED": 0,
+   "NOT_SEEN": 0,
+   "UNKNOWN": 5,
+   "PCT_COMPLETED": null
+  },
+  {
+   "LINE": "7M",
+   "DIRECTION": 1,
+   "SCHEDULED": 5,
+   "COMPLETED": 0,
+   "NOT_SEEN": 0,
+   "UNKNOWN": 5,
+   "PCT_COMPLETED": null
+  },
+  {
+   "LINE": "8M",
+   "DIRECTION": 0,
+   "SCHEDULED": 5,
+   "COMPLETED": 0,
+   "NOT_SEEN": 0,
+   "UNKNOWN": 5,
+   "PCT_COMPLETED": null
+  },
+  {
+   "LINE": "8M",
+   "DIRECTION": 1,
+   "SCHEDULED": 6,
+   "COMPLETED": 0,
+   "NOT_SEEN": 0,
+   "UNKNOWN": 6,
+   "PCT_COMPLETED": null
+  },
+  {
+   "LINE": "9M",
+   "DIRECTION": 0,
+   "SCHEDULED": 5,
+   "COMPLETED": 0,
+   "NOT_SEEN": 0,
+   "UNKNOWN": 5,
+   "PCT_COMPLETED": null
+  },
+  {
+   "LINE": "9M",
+   "DIRECTION": 1,
+   "SCHEDULED": 6,
+   "COMPLETED": 0,
+   "NOT_SEEN": 0,
+   "UNKNOWN": 6,
+   "PCT_COMPLETED": null
+  },
+  {
+   "LINE": "10M",
+   "DIRECTION": 0,
+   "SCHEDULED": 5,
+   "COMPLETED": 0,
+   "NOT_SEEN": 0,
+   "UNKNOWN": 5,
+   "PCT_COMPLETED": null
+  },
+  {
+   "LINE": "10M",
+   "DIRECTION": 1,
+   "SCHEDULED": 5,
+   "COMPLETED": 0,
+   "NOT_SEEN": 0,
+   "UNKNOWN": 5,
+   "PCT_COMPLETED": null
+  },
+  {
+   "LINE": "11M",
+   "DIRECTION": 0,
+   "SCHEDULED": 5,
+   "COMPLETED": 0,
+   "NOT_SEEN": 0,
+   "UNKNOWN": 5,
+   "PCT_COMPLETED": null
+  },
+  {
+   "LINE": "11M",
+   "DIRECTION": 1,
+   "SCHEDULED": 10,
+   "COMPLETED": 0,
+   "NOT_SEEN": 0,
+   "UNKNOWN": 10,
+   "PCT_COMPLETED": null
+  },
+  {
+   "LINE": "12M",
+   "DIRECTION": 0,
+   "SCHEDULED": 5,
+   "COMPLETED": 0,
+   "NOT_SEEN": 0,
+   "UNKNOWN": 5,
+   "PCT_COMPLETED": null
+  },
+  {
+   "LINE": "12M",
+   "DIRECTION": 1,
+   "SCHEDULED": 6,
+   "COMPLETED": 0,
+   "NOT_SEEN": 0,
+   "UNKNOWN": 6,
+   "PCT_COMPLETED": null
+  },
+  {
+   "LINE": "13M",
+   "DIRECTION": 0,
+   "SCHEDULED": 5,
+   "COMPLETED": 0,
+   "NOT_SEEN": 0,
+   "UNKNOWN": 5,
+   "PCT_COMPLETED": null
+  },
+  {
+   "LINE": "13M",
+   "DIRECTION": 1,
+   "SCHEDULED": 6,
+   "COMPLETED": 0,
+   "NOT_SEEN": 0,
+   "UNKNOWN": 6,
+   "PCT_COMPLETED": null
+  },
+  {
+   "LINE": "200",
+   "DIRECTION": 0,
+   "SCHEDULED": 86,
+   "COMPLETED": 5,
+   "NOT_SEEN": 0,
+   "UNKNOWN": 81,
+   "PCT_COMPLETED": 100.0
+  },
+  {
+   "LINE": "200",
+   "DIRECTION": 1,
+   "SCHEDULED": 84,
+   "COMPLETED": 5,
+   "NOT_SEEN": 0,
+   "UNKNOWN": 79,
+   "PCT_COMPLETED": 100.0
+  },
+  {
+   "LINE": "201",
+   "DIRECTION": 0,
+   "SCHEDULED": 67,
+   "COMPLETED": 1,
+   "NOT_SEEN": 0,
+   "UNKNOWN": 66,
+   "PCT_COMPLETED": 100.0
+  },
+  {
+   "LINE": "201",
+   "DIRECTION": 1,
+   "SCHEDULED": 64,
+   "COMPLETED": 0,
+   "NOT_SEEN": 0,
+   "UNKNOWN": 64,
+   "PCT_COMPLETED": null
+  },
+  {
+   "LINE": "202",
+   "DIRECTION": 0,
+   "SCHEDULED": 50,
+   "COMPLETED": 0,
+   "NOT_SEEN": 0,
+   "UNKNOWN": 50,
+   "PCT_COMPLETED": null
+  },
+  {
+   "LINE": "202",
+   "DIRECTION": 1,
+   "SCHEDULED": 52,
+   "COMPLETED": 0,
+   "NOT_SEEN": 0,
+   "UNKNOWN": 52,
+   "PCT_COMPLETED": null
+  },
+  {
+   "LINE": "203",
+   "DIRECTION": 0,
+   "SCHEDULED": 39,
+   "COMPLETED": 0,
+   "NOT_SEEN": 0,
+   "UNKNOWN": 39,
+   "PCT_COMPLETED": null
+  },
+  {
+   "LINE": "203",
+   "DIRECTION": 1,
+   "SCHEDULED": 40,
+   "COMPLETED": 0,
+   "NOT_SEEN": 0,
+   "UNKNOWN": 40,
+   "PCT_COMPLETED": null
+  },
+  {
+   "LINE": "204",
+   "DIRECTION": 0,
+   "SCHEDULED": 69,
+   "COMPLETED": 0,
+   "NOT_SEEN": 4,
+   "UNKNOWN": 65,
+   "PCT_COMPLETED": 0.0
+  },
+  {
+   "LINE": "204",
+   "DIRECTION": 1,
+   "SCHEDULED": 67,
+   "COMPLETED": 0,
+   "NOT_SEEN": 4,
+   "UNKNOWN": 63,
+   "PCT_COMPLETED": 0.0
+  },
+  {
+   "LINE": "205",
+   "DIRECTION": 0,
+   "SCHEDULED": 101,
+   "COMPLETED": 7,
+   "NOT_SEEN": 0,
+   "UNKNOWN": 94,
+   "PCT_COMPLETED": 100.0
+  },
+  {
+   "LINE": "205",
+   "DIRECTION": 1,
+   "SCHEDULED": 102,
+   "COMPLETED": 9,
+   "NOT_SEEN": 0,
+   "UNKNOWN": 93,
+   "PCT_COMPLETED": 100.0
+  },
+  {
+   "LINE": "206",
+   "DIRECTION": 0,
+   "SCHEDULED": 50,
+   "COMPLETED": 6,
+   "NOT_SEEN": 0,
+   "UNKNOWN": 44,
+   "PCT_COMPLETED": 100.0
+  },
+  {
+   "LINE": "206",
+   "DIRECTION": 1,
+   "SCHEDULED": 47,
+   "COMPLETED": 4,
+   "NOT_SEEN": 0,
+   "UNKNOWN": 43,
+   "PCT_COMPLETED": 100.0
+  },
+  {
+   "LINE": "207",
+   "DIRECTION": 0,
+   "SCHEDULED": 67,
+   "COMPLETED": 0,
+   "NOT_SEEN": 0,
+   "UNKNOWN": 67,
+   "PCT_COMPLETED": null
+  },
+  {
+   "LINE": "207",
+   "DIRECTION": 1,
+   "SCHEDULED": 63,
+   "COMPLETED": 0,
+   "NOT_SEEN": 0,
+   "UNKNOWN": 63,
+   "PCT_COMPLETED": null
+  },
+  {
+   "LINE": "208",
+   "DIRECTION": 0,
+   "SCHEDULED": 34,
+   "COMPLETED": 0,
+   "NOT_SEEN": 0,
+   "UNKNOWN": 34,
+   "PCT_COMPLETED": null
+  },
+  {
+   "LINE": "208",
+   "DIRECTION": 1,
+   "SCHEDULED": 35,
+   "COMPLETED": 0,
+   "NOT_SEEN": 0,
+   "UNKNOWN": 35,
+   "PCT_COMPLETED": null
+  },
+  {
+   "LINE": "209",
+   "DIRECTION": 0,
+   "SCHEDULED": 20,
+   "COMPLETED": 0,
+   "NOT_SEEN": 0,
+   "UNKNOWN": 20,
+   "PCT_COMPLETED": null
+  },
+  {
+   "LINE": "209",
+   "DIRECTION": 1,
+   "SCHEDULED": 20,
+   "COMPLETED": 0,
+   "NOT_SEEN": 0,
+   "UNKNOWN": 20,
+   "PCT_COMPLETED": null
+  },
+  {
+   "LINE": "300",
+   "DIRECTION": 0,
+   "SCHEDULED": 51,
+   "COMPLETED": 0,
+   "NOT_SEEN": 0,
+   "UNKNOWN": 51,
+   "PCT_COMPLETED": null
+  },
+  {
+   "LINE": "301",
+   "DIRECTION": 0,
+   "SCHEDULED": 46,
+   "COMPLETED": 0,
+   "NOT_SEEN": 0,
+   "UNKNOWN": 46,
+   "PCT_COMPLETED": null
+  },
+  {
+   "LINE": "302",
+   "DIRECTION": 0,
+   "SCHEDULED": 60,
+   "COMPLETED": 0,
+   "NOT_SEEN": 0,
+   "UNKNOWN": 60,
+   "PCT_COMPLETED": null
+  },
+  {
+   "LINE": "303",
+   "DIRECTION": 0,
+   "SCHEDULED": 64,
+   "COMPLETED": 0,
+   "NOT_SEEN": 0,
+   "UNKNOWN": 64,
+   "PCT_COMPLETED": null
+  },
+  {
+   "LINE": "304",
+   "DIRECTION": 0,
+   "SCHEDULED": 44,
+   "COMPLETED": 0,
+   "NOT_SEEN": 0,
+   "UNKNOWN": 44,
+   "PCT_COMPLETED": null
+  },
+  {
+   "LINE": "304",
+   "DIRECTION": 1,
+   "SCHEDULED": 45,
+   "COMPLETED": 0,
+   "NOT_SEEN": 0,
+   "UNKNOWN": 45,
+   "PCT_COMPLETED": null
+  },
+  {
+   "LINE": "305",
+   "DIRECTION": 0,
+   "SCHEDULED": 75,
+   "COMPLETED": 0,
+   "NOT_SEEN": 7,
+   "UNKNOWN": 68,
+   "PCT_COMPLETED": 0.0
+  },
+  {
+   "LINE": "305",
+   "DIRECTION": 1,
+   "SCHEDULED": 77,
+   "COMPLETED": 0,
+   "NOT_SEEN": 6,
+   "UNKNOWN": 71,
+   "PCT_COMPLETED": 0.0
+  },
+  {
+   "LINE": "400",
+   "DIRECTION": 0,
+   "SCHEDULED": 62,
+   "COMPLETED": 5,
+   "NOT_SEEN": 0,
+   "UNKNOWN": 57,
+   "PCT_COMPLETED": 100.0
+  },
+  {
+   "LINE": "400",
+   "DIRECTION": 1,
+   "SCHEDULED": 63,
+   "COMPLETED": 5,
+   "NOT_SEEN": 0,
+   "UNKNOWN": 58,
+   "PCT_COMPLETED": 100.0
+  },
+  {
+   "LINE": "401",
+   "DIRECTION": 0,
+   "SCHEDULED": 56,
+   "COMPLETED": 1,
+   "NOT_SEEN": 2,
+   "UNKNOWN": 53,
+   "PCT_COMPLETED": 33.3
+  },
+  {
+   "LINE": "401",
+   "DIRECTION": 1,
+   "SCHEDULED": 56,
+   "COMPLETED": 0,
+   "NOT_SEEN": 2,
+   "UNKNOWN": 54,
+   "PCT_COMPLETED": 0.0
+  },
+  {
+   "LINE": "402",
+   "DIRECTION": 0,
+   "SCHEDULED": 65,
+   "COMPLETED": 6,
+   "NOT_SEEN": 1,
+   "UNKNOWN": 58,
+   "PCT_COMPLETED": 85.7
+  },
+  {
+   "LINE": "402",
+   "DIRECTION": 1,
+   "SCHEDULED": 66,
+   "COMPLETED": 6,
+   "NOT_SEEN": 0,
+   "UNKNOWN": 60,
+   "PCT_COMPLETED": 100.0
+  },
+  {
+   "LINE": "403",
+   "DIRECTION": 0,
+   "SCHEDULED": 21,
+   "COMPLETED": 0,
+   "NOT_SEEN": 0,
+   "UNKNOWN": 21,
+   "PCT_COMPLETED": null
+  },
+  {
+   "LINE": "403",
+   "DIRECTION": 1,
+   "SCHEDULED": 21,
+   "COMPLETED": 0,
+   "NOT_SEEN": 0,
+   "UNKNOWN": 21,
+   "PCT_COMPLETED": null
+  },
+  {
+   "LINE": "404",
+   "DIRECTION": 0,
+   "SCHEDULED": 55,
+   "COMPLETED": 0,
+   "NOT_SEEN": 7,
+   "UNKNOWN": 48,
+   "PCT_COMPLETED": 0.0
+  },
+  {
+   "LINE": "404",
+   "DIRECTION": 1,
+   "SCHEDULED": 53,
+   "COMPLETED": 0,
+   "NOT_SEEN": 7,
+   "UNKNOWN": 46,
+   "PCT_COMPLETED": 0.0
+  },
+  {
+   "LINE": "500",
+   "DIRECTION": 0,
+   "SCHEDULED": 71,
+   "COMPLETED": 0,
+   "NOT_SEEN": 5,
+   "UNKNOWN": 66,
+   "PCT_COMPLETED": 0.0
+  },
+  {
+   "LINE": "500",
+   "DIRECTION": 1,
+   "SCHEDULED": 70,
+   "COMPLETED": 0,
+   "NOT_SEEN": 5,
+   "UNKNOWN": 65,
+   "PCT_COMPLETED": 0.0
+  },
+  {
+   "LINE": "501",
+   "DIRECTION": 0,
+   "SCHEDULED": 40,
+   "COMPLETED": 5,
+   "NOT_SEEN": 0,
+   "UNKNOWN": 35,
+   "PCT_COMPLETED": 100.0
+  },
+  {
+   "LINE": "501",
+   "DIRECTION": 1,
+   "SCHEDULED": 37,
+   "COMPLETED": 4,
+   "NOT_SEEN": 0,
+   "UNKNOWN": 33,
+   "PCT_COMPLETED": 100.0
+  },
+  {
+   "LINE": "502",
+   "DIRECTION": 0,
+   "SCHEDULED": 67,
+   "COMPLETED": 6,
+   "NOT_SEEN": 0,
+   "UNKNOWN": 61,
+   "PCT_COMPLETED": 100.0
+  },
+  {
+   "LINE": "502",
+   "DIRECTION": 1,
+   "SCHEDULED": 72,
+   "COMPLETED": 5,
+   "NOT_SEEN": 0,
+   "UNKNOWN": 67,
+   "PCT_COMPLETED": 100.0
+  },
+  {
+   "LINE": "503",
+   "DIRECTION": 0,
+   "SCHEDULED": 31,
+   "COMPLETED": 2,
+   "NOT_SEEN": 0,
+   "UNKNOWN": 29,
+   "PCT_COMPLETED": 100.0
+  },
+  {
+   "LINE": "503",
+   "DIRECTION": 1,
+   "SCHEDULED": 30,
+   "COMPLETED": 2,
+   "NOT_SEEN": 0,
+   "UNKNOWN": 28,
+   "PCT_COMPLETED": 100.0
+  },
+  {
+   "LINE": "504",
+   "DIRECTION": 0,
+   "SCHEDULED": 46,
+   "COMPLETED": 4,
+   "NOT_SEEN": 0,
+   "UNKNOWN": 42,
+   "PCT_COMPLETED": 100.0
+  },
+  {
+   "LINE": "504",
+   "DIRECTION": 1,
+   "SCHEDULED": 45,
+   "COMPLETED": 5,
+   "NOT_SEEN": 0,
+   "UNKNOWN": 40,
+   "PCT_COMPLETED": 100.0
+  },
+  {
+   "LINE": "505",
+   "DIRECTION": 0,
+   "SCHEDULED": 28,
+   "COMPLETED": 2,
+   "NOT_SEEN": 0,
+   "UNKNOWN": 26,
+   "PCT_COMPLETED": 100.0
+  },
+  {
+   "LINE": "505",
+   "DIRECTION": 1,
+   "SCHEDULED": 29,
+   "COMPLETED": 2,
+   "NOT_SEEN": 0,
+   "UNKNOWN": 27,
+   "PCT_COMPLETED": 100.0
+  },
+  {
+   "LINE": "506",
+   "DIRECTION": 0,
+   "SCHEDULED": 37,
+   "COMPLETED": 0,
+   "NOT_SEEN": 4,
+   "UNKNOWN": 33,
+   "PCT_COMPLETED": 0.0
+  },
+  {
+   "LINE": "506",
+   "DIRECTION": 1,
+   "SCHEDULED": 36,
+   "COMPLETED": 0,
+   "NOT_SEEN": 4,
+   "UNKNOWN": 32,
+   "PCT_COMPLETED": 0.0
+  },
+  {
+   "LINE": "507",
+   "DIRECTION": 0,
+   "SCHEDULED": 36,
+   "COMPLETED": 0,
+   "NOT_SEEN": 5,
+   "UNKNOWN": 31,
+   "PCT_COMPLETED": 0.0
+  },
+  {
+   "LINE": "507",
+   "DIRECTION": 1,
+   "SCHEDULED": 38,
+   "COMPLETED": 0,
+   "NOT_SEEN": 4,
+   "UNKNOWN": 34,
+   "PCT_COMPLETED": 0.0
+  },
+  {
+   "LINE": "508",
+   "DIRECTION": 0,
+   "SCHEDULED": 50,
+   "COMPLETED": 4,
+   "NOT_SEEN": 0,
+   "UNKNOWN": 46,
+   "PCT_COMPLETED": 100.0
+  },
+  {
+   "LINE": "508",
+   "DIRECTION": 1,
+   "SCHEDULED": 48,
+   "COMPLETED": 3,
+   "NOT_SEEN": 1,
+   "UNKNOWN": 44,
+   "PCT_COMPLETED": 75.0
+  },
+  {
+   "LINE": "600",
+   "DIRECTION": 0,
+   "SCHEDULED": 94,
+   "COMPLETED": 8,
+   "NOT_SEEN": 0,
+   "UNKNOWN": 86,
+   "PCT_COMPLETED": 100.0
+  },
+  {
+   "LINE": "600",
+   "DIRECTION": 1,
+   "SCHEDULED": 95,
+   "COMPLETED": 8,
+   "NOT_SEEN": 0,
+   "UNKNOWN": 87,
+   "PCT_COMPLETED": 100.0
+  },
+  {
+   "LINE": "601",
+   "DIRECTION": 0,
+   "SCHEDULED": 35,
+   "COMPLETED": 4,
+   "NOT_SEEN": 0,
+   "UNKNOWN": 31,
+   "PCT_COMPLETED": 100.0
+  },
+  {
+   "LINE": "601",
+   "DIRECTION": 1,
+   "SCHEDULED": 35,
+   "COMPLETED": 5,
+   "NOT_SEEN": 0,
+   "UNKNOWN": 30,
+   "PCT_COMPLETED": 100.0
+  },
+  {
+   "LINE": "602",
+   "DIRECTION": 0,
+   "SCHEDULED": 63,
+   "COMPLETED": 5,
+   "NOT_SEEN": 0,
+   "UNKNOWN": 58,
+   "PCT_COMPLETED": 100.0
+  },
+  {
+   "LINE": "602",
+   "DIRECTION": 1,
+   "SCHEDULED": 61,
+   "COMPLETED": 0,
+   "NOT_SEEN": 5,
+   "UNKNOWN": 56,
+   "PCT_COMPLETED": 0.0
+  },
+  {
+   "LINE": "603",
+   "DIRECTION": 0,
+   "SCHEDULED": 26,
+   "COMPLETED": 0,
+   "NOT_SEEN": 4,
+   "UNKNOWN": 22,
+   "PCT_COMPLETED": 0.0
+  },
+  {
+   "LINE": "603",
+   "DIRECTION": 1,
+   "SCHEDULED": 27,
+   "COMPLETED": 0,
+   "NOT_SEEN": 4,
+   "UNKNOWN": 23,
+   "PCT_COMPLETED": 0.0
+  },
+  {
+   "LINE": "604",
+   "DIRECTION": 0,
+   "SCHEDULED": 34,
+   "COMPLETED": 0,
+   "NOT_SEEN": 0,
+   "UNKNOWN": 34,
+   "PCT_COMPLETED": null
+  },
+  {
+   "LINE": "604",
+   "DIRECTION": 1,
+   "SCHEDULED": 35,
+   "COMPLETED": 0,
+   "NOT_SEEN": 0,
+   "UNKNOWN": 35,
+   "PCT_COMPLETED": null
+  },
+  {
+   "LINE": "605",
+   "DIRECTION": 0,
+   "SCHEDULED": 25,
+   "COMPLETED": 0,
+   "NOT_SEEN": 0,
+   "UNKNOWN": 25,
+   "PCT_COMPLETED": null
+  },
+  {
+   "LINE": "605",
+   "DIRECTION": 1,
+   "SCHEDULED": 24,
+   "COMPLETED": 0,
+   "NOT_SEEN": 0,
+   "UNKNOWN": 24,
+   "PCT_COMPLETED": null
+  },
+  {
+   "LINE": "700",
+   "DIRECTION": 0,
+   "SCHEDULED": 53,
+   "COMPLETED": 2,
+   "NOT_SEEN": 2,
+   "UNKNOWN": 49,
+   "PCT_COMPLETED": 50.0
+  },
+  {
+   "LINE": "700",
+   "DIRECTION": 1,
+   "SCHEDULED": 54,
+   "COMPLETED": 2,
+   "NOT_SEEN": 2,
+   "UNKNOWN": 50,
+   "PCT_COMPLETED": 50.0
+  },
+  {
+   "LINE": "701",
+   "DIRECTION": 0,
+   "SCHEDULED": 64,
+   "COMPLETED": 4,
+   "NOT_SEEN": 2,
+   "UNKNOWN": 58,
+   "PCT_COMPLETED": 66.7
+  },
+  {
+   "LINE": "701",
+   "DIRECTION": 1,
+   "SCHEDULED": 63,
+   "COMPLETED": 2,
+   "NOT_SEEN": 2,
+   "UNKNOWN": 59,
+   "PCT_COMPLETED": 50.0
+  },
+  {
+   "LINE": "702",
+   "DIRECTION": 0,
+   "SCHEDULED": 63,
+   "COMPLETED": 0,
+   "NOT_SEEN": 5,
+   "UNKNOWN": 58,
+   "PCT_COMPLETED": 0.0
+  },
+  {
+   "LINE": "702",
+   "DIRECTION": 1,
+   "SCHEDULED": 62,
+   "COMPLETED": 0,
+   "NOT_SEEN": 5,
+   "UNKNOWN": 57,
+   "PCT_COMPLETED": 0.0
+  },
+  {
+   "LINE": "703",
+   "DIRECTION": 0,
+   "SCHEDULED": 29,
+   "COMPLETED": 0,
+   "NOT_SEEN": 0,
+   "UNKNOWN": 29,
+   "PCT_COMPLETED": null
+  },
+  {
+   "LINE": "703",
+   "DIRECTION": 1,
+   "SCHEDULED": 28,
+   "COMPLETED": 0,
+   "NOT_SEEN": 0,
+   "UNKNOWN": 28,
+   "PCT_COMPLETED": null
+  },
+  {
+   "LINE": "704",
+   "DIRECTION": 0,
+   "SCHEDULED": 54,
+   "COMPLETED": 0,
+   "NOT_SEEN": 0,
+   "UNKNOWN": 54,
+   "PCT_COMPLETED": null
+  },
+  {
+   "LINE": "704",
+   "DIRECTION": 1,
+   "SCHEDULED": 54,
+   "COMPLETED": 2,
+   "NOT_SEEN": 0,
+   "UNKNOWN": 52,
+   "PCT_COMPLETED": 100.0
+  },
+  {
+   "LINE": "705",
+   "DIRECTION": 0,
+   "SCHEDULED": 30,
+   "COMPLETED": 0,
+   "NOT_SEEN": 0,
+   "UNKNOWN": 30,
+   "PCT_COMPLETED": null
+  },
+  {
+   "LINE": "705",
+   "DIRECTION": 1,
+   "SCHEDULED": 30,
+   "COMPLETED": 0,
+   "NOT_SEEN": 0,
+   "UNKNOWN": 30,
+   "PCT_COMPLETED": null
+  },
+  {
+   "LINE": "706",
+   "DIRECTION": 0,
+   "SCHEDULED": 12,
+   "COMPLETED": 0,
+   "NOT_SEEN": 2,
+   "UNKNOWN": 10,
+   "PCT_COMPLETED": 0.0
+  },
+  {
+   "LINE": "706",
+   "DIRECTION": 1,
+   "SCHEDULED": 12,
+   "COMPLETED": 0,
+   "NOT_SEEN": 2,
+   "UNKNOWN": 10,
+   "PCT_COMPLETED": 0.0
+  },
+  {
+   "LINE": "707",
+   "DIRECTION": 0,
+   "SCHEDULED": 10,
+   "COMPLETED": 0,
+   "NOT_SEEN": 0,
+   "UNKNOWN": 10,
+   "PCT_COMPLETED": null
+  },
+  {
+   "LINE": "707",
+   "DIRECTION": 1,
+   "SCHEDULED": 10,
+   "COMPLETED": 0,
+   "NOT_SEEN": 0,
+   "UNKNOWN": 10,
+   "PCT_COMPLETED": null
+  },
+  {
+   "LINE": "800",
+   "DIRECTION": 0,
+   "SCHEDULED": 70,
+   "COMPLETED": 0,
+   "NOT_SEEN": 4,
+   "UNKNOWN": 66,
+   "PCT_COMPLETED": 0.0
+  },
+  {
+   "LINE": "800",
+   "DIRECTION": 1,
+   "SCHEDULED": 68,
+   "COMPLETED": 0,
+   "NOT_SEEN": 3,
+   "UNKNOWN": 65,
+   "PCT_COMPLETED": 0.0
+  },
+  {
+   "LINE": "801",
+   "DIRECTION": 0,
+   "SCHEDULED": 57,
+   "COMPLETED": 2,
+   "NOT_SEEN": 3,
+   "UNKNOWN": 52,
+   "PCT_COMPLETED": 40.0
+  },
+  {
+   "LINE": "801",
+   "DIRECTION": 1,
+   "SCHEDULED": 54,
+   "COMPLETED": 2,
+   "NOT_SEEN": 2,
+   "UNKNOWN": 50,
+   "PCT_COMPLETED": 50.0
+  },
+  {
+   "LINE": "803",
+   "DIRECTION": 0,
+   "SCHEDULED": 38,
+   "COMPLETED": 5,
+   "NOT_SEEN": 0,
+   "UNKNOWN": 33,
+   "PCT_COMPLETED": 100.0
+  },
+  {
+   "LINE": "803",
+   "DIRECTION": 1,
+   "SCHEDULED": 34,
+   "COMPLETED": 4,
+   "NOT_SEEN": 0,
+   "UNKNOWN": 30,
+   "PCT_COMPLETED": 100.0
+  },
+  {
+   "LINE": "804",
+   "DIRECTION": 0,
+   "SCHEDULED": 50,
+   "COMPLETED": 0,
+   "NOT_SEEN": 0,
+   "UNKNOWN": 50,
+   "PCT_COMPLETED": null
+  },
+  {
+   "LINE": "804",
+   "DIRECTION": 1,
+   "SCHEDULED": 51,
+   "COMPLETED": 0,
+   "NOT_SEEN": 0,
+   "UNKNOWN": 51,
+   "PCT_COMPLETED": null
+  },
+  {
+   "LINE": "805",
+   "DIRECTION": 0,
+   "SCHEDULED": 31,
+   "COMPLETED": 3,
+   "NOT_SEEN": 0,
+   "UNKNOWN": 28,
+   "PCT_COMPLETED": 100.0
+  },
+  {
+   "LINE": "805",
+   "DIRECTION": 1,
+   "SCHEDULED": 33,
+   "COMPLETED": 3,
+   "NOT_SEEN": 0,
+   "UNKNOWN": 30,
+   "PCT_COMPLETED": 100.0
+  },
+  {
+   "LINE": "806",
+   "DIRECTION": 0,
+   "SCHEDULED": 37,
+   "COMPLETED": 4,
+   "NOT_SEEN": 0,
+   "UNKNOWN": 33,
+   "PCT_COMPLETED": 100.0
+  },
+  {
+   "LINE": "806",
+   "DIRECTION": 1,
+   "SCHEDULED": 36,
+   "COMPLETED": 3,
+   "NOT_SEEN": 0,
+   "UNKNOWN": 33,
+   "PCT_COMPLETED": 100.0
+  },
+  {
+   "LINE": "900",
+   "DIRECTION": 0,
+   "SCHEDULED": 26,
+   "COMPLETED": 0,
+   "NOT_SEEN": 0,
+   "UNKNOWN": 26,
+   "PCT_COMPLETED": null
+  },
+  {
+   "LINE": "900",
+   "DIRECTION": 1,
+   "SCHEDULED": 26,
+   "COMPLETED": 0,
+   "NOT_SEEN": 0,
+   "UNKNOWN": 26,
+   "PCT_COMPLETED": null
+  },
+  {
+   "LINE": "901",
+   "DIRECTION": 0,
+   "SCHEDULED": 38,
+   "COMPLETED": 0,
+   "NOT_SEEN": 3,
+   "UNKNOWN": 35,
+   "PCT_COMPLETED": 0.0
+  },
+  {
+   "LINE": "901",
+   "DIRECTION": 1,
+   "SCHEDULED": 37,
+   "COMPLETED": 0,
+   "NOT_SEEN": 3,
+   "UNKNOWN": 34,
+   "PCT_COMPLETED": 0.0
+  },
+  {
+   "LINE": "902",
+   "DIRECTION": 0,
+   "SCHEDULED": 47,
+   "COMPLETED": 6,
+   "NOT_SEEN": 0,
+   "UNKNOWN": 41,
+   "PCT_COMPLETED": 100.0
+  },
+  {
+   "LINE": "902",
+   "DIRECTION": 1,
+   "SCHEDULED": 45,
+   "COMPLETED": 4,
+   "NOT_SEEN": 0,
+   "UNKNOWN": 41,
+   "PCT_COMPLETED": 100.0
+  },
+  {
+   "LINE": "903",
+   "DIRECTION": 0,
+   "SCHEDULED": 70,
+   "COMPLETED": 5,
+   "NOT_SEEN": 0,
+   "UNKNOWN": 65,
+   "PCT_COMPLETED": 100.0
+  },
+  {
+   "LINE": "903",
+   "DIRECTION": 1,
+   "SCHEDULED": 72,
+   "COMPLETED": 6,
+   "NOT_SEEN": 0,
+   "UNKNOWN": 66,
+   "PCT_COMPLETED": 100.0
+  },
+  {
+   "LINE": "904",
+   "DIRECTION": 0,
+   "SCHEDULED": 48,
+   "COMPLETED": 3,
+   "NOT_SEEN": 0,
+   "UNKNOWN": 45,
+   "PCT_COMPLETED": 100.0
+  },
+  {
+   "LINE": "904",
+   "DIRECTION": 1,
+   "SCHEDULED": 50,
+   "COMPLETED": 4,
+   "NOT_SEEN": 0,
+   "UNKNOWN": 46,
+   "PCT_COMPLETED": 100.0
+  },
+  {
+   "LINE": "905",
+   "DIRECTION": 0,
+   "SCHEDULED": 68,
+   "COMPLETED": 5,
+   "NOT_SEEN": 0,
+   "UNKNOWN": 63,
+   "PCT_COMPLETED": 100.0
+  },
+  {
+   "LINE": "905",
+   "DIRECTION": 1,
+   "SCHEDULED": 66,
+   "COMPLETED": 4,
+   "NOT_SEEN": 0,
+   "UNKNOWN": 62,
+   "PCT_COMPLETED": 100.0
+  },
+  {
+   "LINE": "906",
+   "DIRECTION": 0,
+   "SCHEDULED": 35,
+   "COMPLETED": 0,
+   "NOT_SEEN": 3,
+   "UNKNOWN": 32,
+   "PCT_COMPLETED": 0.0
+  },
+  {
+   "LINE": "906",
+   "DIRECTION": 1,
+   "SCHEDULED": 35,
+   "COMPLETED": 0,
+   "NOT_SEEN": 2,
+   "UNKNOWN": 33,
+   "PCT_COMPLETED": 0.0
+  },
+  {
+   "LINE": "907",
+   "DIRECTION": 0,
+   "SCHEDULED": 54,
+   "COMPLETED": 5,
+   "NOT_SEEN": 0,
+   "UNKNOWN": 49,
+   "PCT_COMPLETED": 100.0
+  },
+  {
+   "LINE": "907",
+   "DIRECTION": 1,
+   "SCHEDULED": 55,
+   "COMPLETED": 4,
+   "NOT_SEEN": 0,
+   "UNKNOWN": 51,
+   "PCT_COMPLETED": 100.0
+  },
+  {
+   "LINE": "ZC",
+   "DIRECTION": 0,
+   "SCHEDULED": 25,
+   "COMPLETED": 0,
+   "NOT_SEEN": 0,
+   "UNKNOWN": 25,
+   "PCT_COMPLETED": null
+  },
+  {
+   "LINE": "ZC",
+   "DIRECTION": 1,
+   "SCHEDULED": 25,
+   "COMPLETED": 0,
+   "NOT_SEEN": 0,
+   "UNKNOWN": 25,
+   "PCT_COMPLETED": null
+  }
+ ]
+}
