@@ -1,5 +1,0 @@
-[{"id":"3514","directionId":0,"routeId":"300","routeShortName":"300","lat":41.165,"lng":-8.589,"speed":1.1,"bearing":195,"timestamp":1797336386,"tripId":"300_0_3|351|D1|T1|N7"},
-{"id":"1384","directionId":1,"routeId":"205","routeShortName":"205","lat":41.181,"lng":-8.583,"speed":0,"bearing":117,"timestamp":1797336390,"tripId":"205_0_2|351|D1|T2|N7"},
-{"id":"3372","directionId":0,"routeId":"604","routeShortName":"604","lat":41.237,"lng":-8.670,"speed":5,"bearing":147,"timestamp":1797336389,"tripId":"604_0_1|351|D1|T1|N7"},
-{"id":"9999","directionId":1,"routeId":"704","routeShortName":"704","lat":41.2,"lng":-8.5,"speed":0,"bearing":0,"timestamp":1797332000,"tripId":"704_0_2|351|D1|T9|N1"},
-{"id":"8888","directionId":1,"routeId":"704","routeShortName":"704","lat":41.2,"lng":-8.5,"speed":0,"bearing":0,"timestamp":1797336390}]
