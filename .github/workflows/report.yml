@@ -1,0 +1,49 @@
+name: Daily report
+
+on:
+  schedule:
+    - cron: "0 7 * * *"
+      timezone: "Europe/Lisbon"
+  workflow_dispatch:
+    inputs:
+      date:
+        description: "Service day YYYY-MM-DD (empty = yesterday)"
+        required: false
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: report
+
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r report/requirements.txt
+      - run: python report/report.py "$REPORT_DATE"
+        env:
+          SUPABASE_DB_URL: ${{ secrets.SUPABASE_DB_URL }}
+          REPORT_DATE: ${{ inputs.date }}
+      - name: Commit report
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add report/site
+          git diff --cached --quiet || git commit -m "Daily report"
+          git pull --rebase
+          git push
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: report/site
+      - id: deploy
+        uses: actions/deploy-pages@v4
