@@ -13,7 +13,7 @@ MAX_GAP = timedelta(minutes=3)
 
 
 def key(trip_id):
-    return re.sub(r"^([^|]*)\|[^|]*\|(.*)$", r"\1|\2", trip_id)
+    return trip_id
 
 
 def rows(z, name):
