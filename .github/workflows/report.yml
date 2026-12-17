@@ -32,7 +32,7 @@ jobs:
       - run: pip install -r report/requirements.txt
       - run: python report/report.py "$REPORT_DATE"
         env:
-          SUPABASE_DB_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
           REPORT_DATE: ${{ inputs.date }}
       - name: Commit report
         run: |
